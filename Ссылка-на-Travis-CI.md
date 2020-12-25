@@ -1,0 +1,1 @@
+[![Build Status](https://travis-ci.com/timerke/SimpleTextAnalyzer.svg?branch=main)](https://travis-ci.com/timerke/SimpleTextAnalyzer)
